@@ -19,10 +19,12 @@ My Linux desktop configs.
 
 3. Remove your existing configs (stow won't overwrite real files)
 
-4. Link the configs into `~` (run from inside the repo):
+4. Link the configs into `~` and the assets into `~/.local/share` (run from inside the repo):
 
    ```bash
    stow -d .. -t ~ --no-folding linux-desktop
+   stow -d . -t ~/.local/share --no-folding assets
+   fc-cache -f
    ```
 
 ## Update
@@ -32,6 +34,8 @@ Run from inside the repo:
 ```bash
 git pull
 stow -d .. -t ~ --no-folding -R linux-desktop
+stow -d . -t ~/.local/share --no-folding -R assets
+fc-cache -f
 ```
 
 ## Uninstall
@@ -40,6 +44,7 @@ Run from inside the repo:
 
 ```bash
 stow -d .. -t ~ -D linux-desktop
+stow -d . -t ~/.local/share -D assets
 cd ..
 rm -rf linux-desktop
 ```
