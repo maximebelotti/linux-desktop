@@ -1,0 +1,8 @@
+# Files of the repo that must NOT be linked into ~
+# (this list replaces stow's built-in defaults, so they are repeated here)
+^/\.stowrc
+^/\.stow-local-ignore
+^/\.git$
+^/\.gitignore
+^/README.*
+^/LICENSE.*

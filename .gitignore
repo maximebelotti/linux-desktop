@@ -1,0 +1,64 @@
+# ---------------------------------------------------------------
+# Secrets: never commit
+# ---------------------------------------------------------------
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+*.gpg
+*.asc
+id_rsa*
+id_ed25519*
+id_ecdsa*
+!*.pub
+*token*
+*secret*
+*password*
+*credentials*
+hosts.yml
+
+# ---------------------------------------------------------------
+# Backups / editor leftovers
+# ---------------------------------------------------------------
+*~
+*.bak
+*.old
+*.orig
+*.rej
+*.swp
+*.swo
+*.tmp
+\#*\#
+.\#*
+
+# ---------------------------------------------------------------
+# Caches, logs, runtime state written by apps
+# ---------------------------------------------------------------
+*.log
+*.pid
+*.lock
+.cache/
+__pycache__/
+*.pyc
+node_modules/
+
+# Thunar: auto-generated shortcut list (only commit if customized)
+.config/Thunar/accels.scm
+
+# Xfce/Thunar settings: mixes prefs with window size, last folder...
+.config/xfce4/
+
+# ---------------------------------------------------------------
+# OS / tool files
+# ---------------------------------------------------------------
+.directory
+.Trash-*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Stow config is per-machine (lives in ~/dotfiles/.stowrc)
+.stowrc
